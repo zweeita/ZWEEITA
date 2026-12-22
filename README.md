@@ -28,4 +28,3 @@
 <div align="center">
   <img src="./601156BF-ACB0-4916-B5D1-194957C726A9.jpeg" width="100%" />
 </div>
-
